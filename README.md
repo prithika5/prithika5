@@ -1,7 +1,7 @@
 <h3><img src="h_about.svg" alt="about me" height="38" /></h3>
 
 - 🎓 B.S. Computer Science & Engineering @ **UC Davis**, minor in Technology Management (class of 2028)
-- 🌉 Bay Area girl, from Dublin, CA
+- 🌉 Bay Area, from Dublin, CA
 - 🤖 Into AI/ML, data pipelines, and building things people actually use
 - 💌 Open to **SWE and ML/AI internships**, so say hi!
 
