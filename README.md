@@ -21,7 +21,7 @@
 
 ---
 
-### ʚ♡ɞ things i've made
+### 🍓 things i've made
 
 <table>
   <tr>
