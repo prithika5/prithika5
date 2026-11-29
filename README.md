@@ -56,7 +56,7 @@
 
 ---
 
-### 🩰 my toolbox
+### 🧸 my toolbox
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=python,cpp,ts,js,react,nextjs,nodejs,tailwind&theme=light" alt="languages and frameworks" />
