@@ -11,7 +11,7 @@
 
 ---
 
-### 🎀 about me
+<h3><img src="h_about.svg" alt="about me" height="38" /></h3>
 
 - 🎓 B.S. Computer Science & Engineering @ **UC Davis**, minor in Technology Management (class of 2028)
 - 🌉 Bay Area girl, from Dublin, CA
@@ -21,7 +21,7 @@
 
 ---
 
-### 💻 things i've made
+<h3><img src="h_projects.svg" alt="things i've made" height="38" /></h3>
 
 <table>
   <tr>
@@ -56,7 +56,7 @@
 
 ---
 
-### 🧸 my toolbox
+<h3><img src="h_toolbox.svg" alt="my toolbox" height="38" /></h3>
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=python,cpp,ts,js,react,nextjs,nodejs,tailwind&theme=light" alt="languages and frameworks" />
