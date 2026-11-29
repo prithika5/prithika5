@@ -16,7 +16,6 @@
 - 🎓 B.S. Computer Science & Engineering @ **UC Davis**, minor in Technology Management (class of 2028)
 - 🌉 Bay Area girl, from Dublin, CA
 - 🤖 Into AI/ML, data pipelines, and building things people actually use
-- 🌱 Currently leveling up on data structures & algorithms, Python, and cloud
 - 💌 Open to **SWE and ML/AI internships**, so say hi!
 
 ---
