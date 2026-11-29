@@ -1,16 +1,3 @@
-<p align="center">
-  <img src="banner.svg" alt="hi, i'm prithika! cs &amp; engineering @ uc davis" width="100%" />
-</p>
-
-<p align="center">building ai &amp; data tools ♡</p>
-
-<p align="center">
-  <a href="https://routehacker.vercel.app"><img src="https://img.shields.io/badge/RouteHacker%20live-f9c6d4?style=for-the-badge&logo=vercel&logoColor=a64d79" alt="RouteHacker live" /></a>
-  <a href="https://hive-network-kohl.vercel.app"><img src="https://img.shields.io/badge/Hive%20Network%20live-fdf0e6?style=for-the-badge&logo=vercel&logoColor=a64d79" alt="Hive Network live" /></a>
-</p>
-
----
-
 <h3><img src="h_about.svg" alt="about me" height="38" /></h3>
 
 - 🎓 B.S. Computer Science & Engineering @ **UC Davis**, minor in Technology Management (class of 2028)
